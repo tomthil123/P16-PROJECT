@@ -1,0 +1,9 @@
+[submodule "ChampSim"]
+	path = ChampSim
+	url = https://github.com/ChampSim/ChampSim.git
+[submodule "gapbs"]
+	path = gapbs
+	url = https://github.com/sbeamer/gapbs.git
+[submodule "hpcg"]
+	path = hpcg
+	url = https://github.com/hpcg-benchmark/hpcg.git

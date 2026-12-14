@@ -1,0 +1,19 @@
+Generate Time:       0.04315
+Build Time:          0.05280
+Graph has 4096 nodes and 48386 undirected edges for degree: 11
+Trial Time:          0.00324
+Verification:           PASS
+Verification Time:   0.00052
+Trial Time:          0.00301
+Verification:           PASS
+Verification Time:   0.00049
+Trial Time:          0.00289
+Verification:           PASS
+Verification Time:   0.00049
+Trial Time:          0.00284
+Verification:           PASS
+Verification Time:   0.00052
+Trial Time:          0.00257
+Verification:           PASS
+Verification Time:   0.00062
+Average Time:        0.00291

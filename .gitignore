@@ -1,0 +1,29 @@
+# Build outputs
+builds/
+ChampSim/bin/
+ChampSim/obj/
+ChampSim/.csconfig/
+hpcg/build_serial/
+gapbs/bfs
+gapbs/bc
+gapbs/cc
+gapbs/cc_sv
+gapbs/sssp
+gapbs/tc
+gapbs/pr
+gapbs/pr_spmv
+gapbs/converter
+
+# Downloaded archives and Pin installation
+*.tar.gz
+pin-external-*/
+
+# Large raw traces
+results/pin_pilot/*.champsim
+results/pin_pilot/*.out
+results/traces/
+
+# Temporary files
+*.o
+*.log
+__pycache__/
